@@ -59,9 +59,9 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 
 ## Developed By
 
-**Name:** ASHFAK N
+**Name:** MOHAMMED JASITH J
 
-**Register No:** 212225230022
+**Register No:** 212225230180
 
 ## Program
 
@@ -71,7 +71,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 # Step 2: Read the image and convert to grayscale
-image = cv2.imread('ASHFAK.png')  # Replace with your image file path
+image = cv2.imread('jasith.jpeg.jpeg')  # Replace with your image file path
 gray_image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)  # Convert to grayscale
 # Original Image
 plt.subplot(2, 2, 1)
